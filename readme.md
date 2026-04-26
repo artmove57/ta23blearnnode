@@ -9,3 +9,4 @@ rebase-scenario-line=main\nrebase-scenario-line=feature
 
 feature-extra-1
 feature-extra-2
+feature-extra-3
