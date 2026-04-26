@@ -1,8 +1,2 @@
-# learnnode
-
-NODE_OPTIONS=--disable-warning=ExperimentalWarning --disable-warning=DeprecationWarning
-exercise-main-line-1
-
-merge-conflict-line-main
-merge-conflict-line-feature
-rebase-scenario-line=main
+# Learngit
+change 1
