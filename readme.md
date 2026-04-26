@@ -7,3 +7,4 @@ merge-conflict-line-main
 merge-conflict-line-feature
 rebase-scenario-line=main\nrebase-scenario-line=feature
 
+feature-extra-1
