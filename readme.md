@@ -5,4 +5,5 @@ exercise-main-line-1
 
 merge-conflict-line-main
 merge-conflict-line-feature
-rebase-scenario-line=main
+rebase-scenario-line=main\nrebase-scenario-line=feature
+
